@@ -41,4 +41,5 @@ Consider starting the commit message with an applicable emoji:
   * :memo: `:memo:` when writing docs.
   * :lipstick: `:lipstick:` for refactoring and improving the format/structure of the code
   * :bug: `:bug:` for bugfix
+  * :art: `:art:` when writing code which implements some new features
   * TODO 
