@@ -10,7 +10,7 @@
  6. Wrap the body at 100 characters
  7. Use the body to explain what and why vs. how
 
-# Example
+## Example
 
 Copied from [Git official documentation](http://git-scm.com/book/ch5-2.html#Commit-Guidelines) (with minor changes)
 
@@ -32,4 +32,10 @@ Further paragraphs come after blank lines.
   - Typically a hyphen or asterisk is used for the bullet,
     preceded by a single space, with blank lines in
     between, but conventions vary here
+```
+
+## Emoticons
+Consider starting the commit message with an applicable emoji:
+```
+TODO
 ```
