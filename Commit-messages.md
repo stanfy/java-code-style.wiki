@@ -12,7 +12,7 @@
 
 # Example
 
-Copied from [Git official documentation](http://git-scm.com/book/ch5-2.html#Commit-Guidelines)
+Copied from [Git official documentation](http://git-scm.com/book/ch5-2.html#Commit-Guidelines) (with minor changes)
 
 ```
 Short (72 chars or less) summary of changes
@@ -33,5 +33,3 @@ Further paragraphs come after blank lines.
     preceded by a single space, with blank lines in
     between, but conventions vary here
 ```
-
-Also:
