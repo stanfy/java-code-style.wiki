@@ -3,11 +3,11 @@
 [Original article](http://chris.beams.io/posts/git-commit/)
 
  1. Separate subject from body with a blank line
- 2. Limit the subject line to 50 characters
+ 2. Limit the subject line to 72 characters
  3. Capitalize the subject line
  4. Do not end the subject line with a period
  5. Use the imperative mood in the subject line
- 6. Wrap the body at 72 characters
+ 6. Wrap the body at 100 characters
  7. Use the body to explain what and why vs. how
 
 # Example
@@ -15,10 +15,10 @@
 Copied from [Git official documentation](http://git-scm.com/book/ch5-2.html#Commit-Guidelines)
 
 ```
-Short (50 chars or less) summary of changes
+Short (72 chars or less) summary of changes
 
 More detailed explanatory text, if necessary.  Wrap it to
-about 72 characters or so.  In some contexts, the first
+about 100 characters or so.  In some contexts, the first
 line is treated as the subject of an email and the rest of
 the text as the body.  The blank line separating the
 summary from the body is critical (unless you omit the body
