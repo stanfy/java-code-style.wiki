@@ -36,6 +36,9 @@ Further paragraphs come after blank lines.
 
 ## Emoticons
 Consider starting the commit message with an applicable emoji:
-```
-TODO
-```
+
+Add feature TODO
+:memo: `:memo:` when writing docs
+:lipstick: `:lipstick:` for refactoring and improving the format/structure of the code
+:bug: `:bug:` for bugfix
+TODO 
