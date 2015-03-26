@@ -42,3 +42,4 @@ Consider starting the commit message with an applicable emoji:
   * TODO for refactoring and improving the format/structure of the code
   * :bug: `:bug:` for bugfix
   * :art: `:art:` when add some UI features or changes
+  * :arrow_up: `:arrow_up:` Upgrading, setting new versions of dependencies
